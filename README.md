@@ -59,3 +59,32 @@ RAHIL KHAN
 Electronics and Computer Engineering Student
 
 **Project:** ESP32-WROOM-32 Custom Development Board
+
+
+## Project Gallery
+
+### 1. Circuit Schematic
+![ESP32 Schematic](images/schematic.png.png)
+
+### 2. PCB Layout
+![PCB Layout](images/pcb-layout.png.png)
+
+### 3. 3D PCB Views
+
+**Front View**
+
+![3D Front View](images/3d-front.png.png)
+
+**Alternate View**
+
+![3D Alternate View](images/3d-angle.png.png)
+
+**Back View**
+
+![PCB Back View](images/3d-back.png.png)
+
+### 4. Gerber Visualization
+![Gerber View](images/gerber-view.png.png)
+
+### 5. Design Rule Check
+![DRC Report](images/drc-report.png.png)
