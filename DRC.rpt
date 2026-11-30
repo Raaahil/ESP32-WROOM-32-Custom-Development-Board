@@ -1,0 +1,218 @@
+** Drc report for ESP32_WROOM_Custom_PCB.kicad_pcb **
+** Created on 2026-11-30T13:14:42 **
+** Report includes: Errors, Warnings **
+
+** Found 40 DRC violations **
+[shorting_items]: Items shorting two nets (nets Net-(J1-SHIELD) and GND)
+    Local override; error
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+    @(101.5800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.4313 mm
+[shorting_items]: Items shorting two nets (nets Net-(J1-SHIELD) and GND)
+    Local override; error
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+    @(101.2750 mm, 120.1300 mm): Track [GND] on F.Cu, length 1.0247 mm
+[shorting_items]: Items shorting two nets (nets Net-(D1-A) and Net-(U2-IO4))
+    Local override; error
+    @(112.0750 mm, 115.5000 mm): Pad 1 [Net-(D1-A)] of R5 on F.Cu
+    @(112.0750 mm, 113.8250 mm): Track [Net-(U2-IO4)] on F.Cu, length 1.6750 mm
+[shorting_items]: Items shorting two nets (nets Net-(U2-EN) and Net-(R3-Pad2))
+    Local override; error
+    @(123.5000 mm, 118.7000 mm): Track [Net-(U2-EN)] on B.Cu, length 6.5000 mm
+    @(123.5000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+[shorting_items]: Items shorting two nets (nets Net-(U2-IO4) and Net-(D1-A))
+    Local override; error
+    @(113.9000 mm, 115.5000 mm): Pad 2 [Net-(U2-IO4)] of R5 on F.Cu
+    @(113.9000 mm, 119.0000 mm): Track [Net-(D1-A)] on F.Cu, length 3.5000 mm
+[shorting_items]: Items shorting two nets (nets Net-(R3-Pad2) and Net-(U2-EN))
+    Local override; error
+    @(130.0000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+    @(130.0000 mm, 118.7000 mm): Track [Net-(U2-EN)] on B.Cu, length 2.3000 mm
+[shorting_items]: Items shorting two nets (nets Net-(J1-SHIELD) and GND)
+    Local override; error
+    @(109.1000 mm, 124.5800 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+    @(110.8800 mm, 124.5800 mm): Track [GND] on F.Cu, length 1.7800 mm
+[shorting_items]: Items shorting two nets (nets Net-(J1-SHIELD) and GND)
+    Local override; error
+    @(107.9800 mm, 119.8250 mm): Pad A12 [Net-(J1-SHIELD)] of J1 on F.Cu
+    @(107.9800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.5450 mm
+[shorting_items]: Items shorting two nets (nets GND and Net-(J1-SHIELD))
+    Local override; error
+    @(100.4600 mm, 124.5800 mm): Track [GND] on F.Cu, length 4.1800 mm
+    @(100.4600 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[shorting_items]: Items shorting two nets (nets Net-(J1-SHIELD) and GND)
+    Local override; error
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+    @(101.5800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.5450 mm
+[shorting_items]: Items shorting two nets (nets GND and Net-(J1-SHIELD))
+    Local override; error
+    @(109.1000 mm, 120.4000 mm): Track [GND] on F.Cu, length 1.8000 mm
+    @(109.1000 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[shorting_items]: Items shorting two nets (nets GND and Net-(J1-SHIELD))
+    Local override; error
+    @(107.9247 mm, 121.5150 mm): Track [GND] on F.Cu, length 3.9183 mm
+    @(109.1000 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1450 mm)
+    Local override; error
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+    @(101.0350 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.8132 mm
+[shorting_items]: Items shorting two nets (nets Net-(R3-Pad2) and Net-(U2-EN))
+    Local override; error
+    @(106.3750 mm, 115.7000 mm): Pad 2 [Net-(R3-Pad2)] of R3 on F.Cu
+    @(106.3750 mm, 112.8250 mm): Track [Net-(U2-EN)] on F.Cu, length 2.8750 mm
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1450 mm)
+    Local override; error
+    @(108.5250 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.8132 mm
+    @(107.9800 mm, 119.8250 mm): Pad A12 [Net-(J1-SHIELD)] of J1 on F.Cu
+[shorting_items]: Items shorting two nets (nets Net-(R3-Pad2) and Net-(U2-EN))
+    Local override; error
+    @(123.5000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+    @(117.3000 mm, 118.7000 mm): Track [Net-(U2-EN)] on B.Cu, length 6.2000 mm
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.0350 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.8132 mm
+    @(100.4600 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(106.3750 mm, 112.8250 mm): Track [Net-(U2-EN)] on F.Cu, length 2.8750 mm
+    @(106.3750 mm, 115.7000 mm): Pad 2 [Net-(R3-Pad2)] of R3 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(107.9247 mm, 121.5150 mm): Track [GND] on F.Cu, length 3.9183 mm
+    @(109.1000 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(112.0750 mm, 113.8250 mm): Track [Net-(U2-IO4)] on F.Cu, length 1.6750 mm
+    @(112.0750 mm, 115.5000 mm): Pad 1 [Net-(D1-A)] of R5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(107.9800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.5450 mm
+    @(107.9800 mm, 119.8250 mm): Pad A12 [Net-(J1-SHIELD)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(107.9800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.5450 mm
+    @(107.9800 mm, 119.8250 mm): Pad B1 [Net-(J1-SHIELD)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(113.9000 mm, 119.0000 mm): Track [Net-(D1-A)] on F.Cu, length 3.5000 mm
+    @(113.9000 mm, 115.5000 mm): Pad 2 [Net-(U2-IO4)] of R5 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(107.9800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.5450 mm
+    @(109.1000 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(109.1000 mm, 120.4000 mm): Track [GND] on F.Cu, length 1.8000 mm
+    @(109.1000 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(123.5000 mm, 118.7000 mm): Track [Net-(U2-EN)] on B.Cu, length 6.5000 mm
+    @(130.0000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(110.8800 mm, 124.5800 mm): Track [GND] on F.Cu, length 1.7800 mm
+    @(109.1000 mm, 124.5800 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(123.5000 mm, 118.7000 mm): Track [Net-(U2-EN)] on B.Cu, length 6.5000 mm
+    @(123.5000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(108.5250 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.8132 mm
+    @(109.1000 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(130.0000 mm, 118.7000 mm): Track [Net-(U2-EN)] on B.Cu, length 2.3000 mm
+    @(130.0000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.2750 mm, 120.1300 mm): Track [GND] on F.Cu, length 1.0247 mm
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.2750 mm, 120.1300 mm): Track [GND] on F.Cu, length 1.0247 mm
+    @(101.5800 mm, 119.8250 mm): Pad B12 [Net-(J1-SHIELD)] of J1 on F.Cu
+[solder_mask_bridge]: Rear solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(117.3000 mm, 118.7000 mm): Track [Net-(U2-EN)] on B.Cu, length 6.2000 mm
+    @(123.5000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.5800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.5450 mm
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.5800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.5450 mm
+    @(101.5800 mm, 119.8250 mm): Pad B12 [Net-(J1-SHIELD)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.5800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.4313 mm
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.5800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.5450 mm
+    @(100.4600 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(101.5800 mm, 119.8250 mm): Track [GND] on F.Cu, length 0.4313 mm
+    @(101.5800 mm, 119.8250 mm): Pad B12 [Net-(J1-SHIELD)] of J1 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(100.4600 mm, 124.5800 mm): Track [GND] on F.Cu, length 4.1800 mm
+    @(100.4600 mm, 124.5800 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(100.4600 mm, 124.5800 mm): Track [GND] on F.Cu, length 4.1800 mm
+    @(100.4600 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+
+** Found 10 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(158.2000 mm, 102.9000 mm): Track [Net-(J2-Pin_3)] on F.Cu, length 4.2657 mm
+    @(134.1650 mm, 101.3350 mm): Track [Net-(J2-Pin_3)] on F.Cu, length 29.4700 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(112.0750 mm, 113.8250 mm): Track [Net-(U2-IO4)] on F.Cu, length 1.6750 mm
+    @(113.9000 mm, 115.5000 mm): Pad 2 [Net-(U2-IO4)] of R5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.9000 mm, 119.0000 mm): Track [Net-(D1-A)] on F.Cu, length 3.5000 mm
+    @(112.0750 mm, 115.5000 mm): Pad 1 [Net-(D1-A)] of R5 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.4600 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+    @(100.4600 mm, 124.5800 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+    @(100.4600 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.9800 mm, 119.8250 mm): Pad B1 [Net-(J1-SHIELD)] of J1 on F.Cu
+    @(101.5800 mm, 119.8250 mm): Pad A1 [Net-(J1-SHIELD)] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.1000 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+    @(107.9800 mm, 119.8250 mm): Pad B1 [Net-(J1-SHIELD)] of J1 on F.Cu
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.1000 mm, 124.5800 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+    @(109.1000 mm, 120.4000 mm): PTH pad SH [Net-(J1-SHIELD)] of J1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(106.3750 mm, 115.7000 mm): Pad 2 [Net-(R3-Pad2)] of R3 on F.Cu
+    @(123.5000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.5000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+    @(130.0000 mm, 118.7000 mm): PTH pad 2 [Net-(R3-Pad2)] of SW1
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

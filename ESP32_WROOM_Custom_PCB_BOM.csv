@@ -1,0 +1,14 @@
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+1;"C1";"C_1206_3216Metric";1;"10µF";;;
+2;"C2";"C_0805_2012Metric";1;"10µF";;;
+3;"C3";"C_1206_3216Metric";1;"0.1µF";;;
+4;"C4";"C_0805_2012Metric";1;"1µF";;;
+5;"D1";"LED_0805_2012Metric";1;"LED";;;
+6;"J1";"USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal";1;"USB_C_Receptacle_USB2.0_16P";;;
+7;"J2";"PinHeader_1x04_P2.54mm_Vertical";1;"Conn_01x04_Pin";;;
+8;"R1, R2";"R_0805_2012Metric";2;"5.1k";;;
+9;"R3, R4";"R_0805_2012Metric";2;"10k";;;
+10;"R5";"R_0805_2012Metric";1;"330Ω";;;
+11;"SW1, SW2";"SW_PUSH_6mm";2;"SW_Push";;;
+12;"U1";"SOT-223-3_TabPin2";1;"AMS1117-3.3";;;
+13;"U2";"ESP32-WROOM-32";1;"ESP32-WROOM-32";;;
