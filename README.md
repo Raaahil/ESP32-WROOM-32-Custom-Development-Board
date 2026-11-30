@@ -55,6 +55,7 @@ Physical PCB fabrication, assembly, and hardware testing have not yet been perfo
 - Wi-Fi and Bluetooth connectivity testing
 
 ## Author
+RAHIL KHAN 
 Electronics and Computer Engineering Student
 
 **Project:** ESP32-WROOM-32 Custom Development Board
